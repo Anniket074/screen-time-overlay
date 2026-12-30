@@ -1,0 +1,6 @@
+build/
+*.jks
+AppTime.apk
+AppTime.apk.idsig
+*.idsig
+.DS_Store
